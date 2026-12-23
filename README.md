@@ -271,7 +271,7 @@ Tareas
 
 ### Database
 
-* Render PostgreSQL
+* Neon PostgreSQL
 
 ---
 
