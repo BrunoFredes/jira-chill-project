@@ -10,13 +10,8 @@ Este proyecto fue desarrollado como una aplicación real de producción, incluye
 
 ### Frontend
 
-[URL_VERCEL]
+https://jira-chill-project.vercel.app/
 
-### Backend API
-
-[URL_RENDER]
-
----
 
 # 📖 Descripción
 
@@ -288,7 +283,7 @@ Servicios utilizados:
 
 * Vercel para frontend
 * Render para backend
-* Render PostgreSQL para persistencia
+* Neon PostgreSQL para persistencia
 
 Configuración mediante variables de entorno.
 
@@ -302,33 +297,6 @@ Configuración mediante variables de entorno.
 * Variables sensibles fuera del repositorio
 * Validación de acceso a recursos protegidos
 
----
-
-# 📸 Capturas
-
-## Login
-
-[Agregar Screenshot]
-
----
-
-## Dashboard
-
-[Agregar Screenshot]
-
----
-
-## Gestión de tareas
-
-[Agregar Screenshot]
-
----
-
-## Modal de tarea
-
-[Agregar Screenshot]
-
----
 
 # ⚙ Instalación Local
 
@@ -428,7 +396,7 @@ GitHub:
 https://github.com/BrunoFredes
 
 LinkedIn:
-[Agregar LinkedIn]
+https://www.linkedin.com/in/fredes-bruno-183235260/
 
 Portfolio:
-[Agregar Portfolio]
+https://myportfolio-front-one.vercel.app/
